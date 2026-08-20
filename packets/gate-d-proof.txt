@@ -1,0 +1,8 @@
+Gate D proof — portable runtime drop-in target
+================================================
+Repo      : PontifexLLC/ohmycli-dropin-d (disposable foreign repo for PR D)
+Git remote: https://github.com/PontifexLLC/ohmycli-dropin-d.git
+Base HEAD : 90887f5ebdec5754306e815c940b84a262f56c09 (branch: main)
+Verified  : `npm test` (node --test) => pass 2, fail 0
+Note      : Operator agent worked inside this target repository; this file
+            is the only change. MERGE_AUTHORIZED: NO — draft PR only.
