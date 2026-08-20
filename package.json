@@ -1,0 +1,11 @@
+{
+  "name": "ohmycli-dropin-d",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Disposable foreign repo for holonic-cli PR D drop-in proof. Not product.",
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check src/greet.js && npm test"
+  }
+}
